@@ -39,4 +39,4 @@ dist-docs
 /test.js
 
 # VSCode user configuration
-.vscode
+config.bat
